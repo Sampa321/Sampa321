@@ -9,7 +9,7 @@
 </p>
 
 <p align="center">
-  <a href="mailto:sampanayak987@gmail.com">
+  <a href="mailto:sampanayak987@gmail.com"> 
     <img src="https://img.shields.io/badge/Gmail-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
   <a href="https://www.linkedin.com/in/sampa-nayak-5486a235a/">
