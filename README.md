@@ -34,6 +34,9 @@
 </p>
 
 <p align="center">
+  <a href="https://portfolio-umber-seven-wmyswbwrzf.vercel.app/" target="_blank">
+    <img src="https://img.shields.io/badge/Visit_My_Portfolio-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/>
+  </a>
   <a href="mailto:sampanayak987@gmail.com"> 
     <img src="https://img.shields.io/badge/Gmail-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white"/>
   </a>
