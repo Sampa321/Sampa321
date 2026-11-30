@@ -8,6 +8,31 @@
   B.Tech CSE 2027 • 700+ GFG • 150+ LeetCode • 50+ NeetCode
 </p>
 
+
+<p align="center">
+  <a href="https://portfolio-umber-seven-wmyswbwrzf.vercel.app/">
+    <img src="https://img.shields.io/badge/Portfolio-Visit%20Website-8A2BE2?style=for-the-badge&logo=vercel&logoColor=white"/>
+  </a>
+  <a href="mailto:sampanayak987@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+  <a href="https://www.linkedin.com/in/sampa-nayak-5486a235a/">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+  <a href="https://github.com/Sampa321">
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+  </a>
+  <a href="https://leetcode.com/Sampa_Nayak1">
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black"/>
+  </a>
+  <a href="https://auth.geeksforgeeks.org/user/sampanas3m4u">
+    <img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/>
+  </a>
+  <a href="https://neetcode.io/user/MagneticAlfred447">
+    <img src="https://img.shields.io/badge/NeetCode-1E88E5?style=for-the-badge&logoColor=white"/>
+  </a>
+</p>
+
 <p align="center">
   <a href="mailto:sampanayak987@gmail.com"> 
     <img src="https://img.shields.io/badge/Gmail-FF6B6B?style=for-the-badge&logo=gmail&logoColor=white"/>
