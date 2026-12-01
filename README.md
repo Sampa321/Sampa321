@@ -41,15 +41,17 @@
 
 ## 🚀 About Me
 
+
 - 🎓 B.Tech in **Computer Science & Engineering (2023–2027)**
 - 📊 CGPA: **8.71/10.0**
 - 🏫 Swami Vivekananda University, West Bengal
 - 💻 Aspiring **Full-Stack Developer & Java Developer**
-- 🧠 Solved **700+ GeeksforGeeks**, **150+ LeetCode** and **50+ NeetCode** problems
-- 🌱 Currently learning **Advanced DSA, React, Node.js, Express.js and Backend Development**
+- 🧠 Solved **700+ GeeksforGeeks, 150+ LeetCode, and 50+ NeetCode** problems
+- 🌱 Currently learning **Advanced DSA, Next.js, Backend Development, and building projects**
 - 💡 Interested in building practical and scalable web applications
 - 📍 West Bengal, India
-- 📫 Email: **sampanayak987@gmail.com**
+- 📫 How to reach me: **[sampanayak987@gmail.com](mailto:sampanayak987@gmail.com)**
+- 📄 Know about my experience: **[View My Resume](YOUR_RESUME_LINK)**
 
 ---
 
