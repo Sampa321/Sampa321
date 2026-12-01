@@ -272,13 +272,19 @@ I regularly practice Data Structures and Algorithms using Java.
 </p>
 
 
+
 ## 📈 Contribution Activity
 
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=Sampa321&theme=tokyo-night&hide_border=true&area=true"
-    alt="Sampa Nayak's Contribution Activity"
-    width="100%"
+    src="https://github-readme-stats.vercel.app/api?username=Sampa321&show_icons=true&theme=tokyonight&hide_border=true"
+    alt="GitHub Stats"
+    width="48%"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=Sampa321&theme=tokyonight&hide_border=true"
+    alt="GitHub Streak"
+    width="48%"
   />
 </p>
 
