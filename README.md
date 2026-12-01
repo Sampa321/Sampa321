@@ -41,7 +41,6 @@
 
 ## 🚀 About Me
 
-
 - 🎓 B.Tech in **Computer Science & Engineering (2023–2027)**
 - 📊 CGPA: **8.71/10.0**
 - 🏫 Swami Vivekananda University, West Bengal
@@ -65,7 +64,7 @@
 
 ### 🌐 Frontend Development
 
-<p align="center">
+<p>
   <img src="https://skillicons.dev/icons?i=html,css,js,tailwind,react" />
 </p>
 
