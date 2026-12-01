@@ -51,7 +51,7 @@
 - 💡 Interested in building practical and scalable web applications
 - 📍 West Bengal, India
 - 📫 How to reach me: **[sampanayak987@gmail.com](mailto:sampanayak987@gmail.com)**
-- 📄 Know about my experience: **[View My Resume](YOUR_RESUME_LINK)**
+- 📄 Know about my experience: **[View My Resume](https://github.com/Sampa321/Resume/blob/main/Sampa_Nayak_Resume_Updated_24_11_2026.pdf)**
 
 ---
 
