@@ -100,17 +100,8 @@
 
 # 📂 Featured Projects
 
-## 🏦 Bank Management System
-
-**Java • JDBC • MySQL • DBMS**
-
-A desktop-based banking application designed to manage customers, accounts and financial transactions.
-
-### Features
-# 🚀 Featured Projects
-
 ## 🛒 1. E-Commerce App
-**Full Stack Web Application | Personal Project**
+**Full Stack Web Application**
 
 A full-stack e-commerce platform that enables users to browse products, manage shopping carts, place orders, and make secure payments using Stripe or Cash on Delivery (COD).
 
@@ -129,7 +120,7 @@ A full-stack e-commerce platform that enables users to browse products, manage s
 ---
 
 ## 📄 2. Resume Builder App
-**Full Stack Web Application | Personal Project**
+**Full Stack Web Application**
 
 A full-stack resume builder that allows users to create, customize, and preview professional resumes using multiple templates. Integrated Gemini AI to assist with generating and improving resume content.
 
@@ -148,7 +139,7 @@ A full-stack resume builder that allows users to create, customize, and preview 
 ---
 
 ## 👥 3. Social Media App
-**Full Stack Web Application | Personal Project**
+**Full Stack Web Application**
 
 A full-stack social media application featuring secure authentication, personalized feeds, user profiles, and a connection management system.
 
@@ -168,7 +159,7 @@ A full-stack social media application featuring secure authentication, personali
 ---
 
 ## 🏦 4. Bank Management System
-**Java Desktop Application | Personal Project**
+**Java Desktop Application**
 
 A Java-based desktop banking application developed to practice object-oriented programming, JDBC connectivity, and database management. It supports customer, account, and transaction management.
 
@@ -189,7 +180,7 @@ A Java-based desktop banking application developed to practice object-oriented p
 ---
 
 ## 📝 5. Notes App
-**Frontend Web Application | Personal Project**
+**Frontend Web Application**
 
 A simple and responsive note-management application that helps users create, organize, update, and manage their daily notes.
 
@@ -203,10 +194,6 @@ A simple and responsive note-management application that helps users create, org
 **🛠️ Technologies:** HTML5 • CSS3 • JavaScript
 
 🔗 [GitHub Repository](https://github.com/Sampa321/DailyDevelopmentPracticeTask/tree/main/MiniProject/Note-APP)
-
----
-
-⭐ **More projects and code:** [Explore my GitHub](https://github.com/Sampa321)
 
 ---
  
