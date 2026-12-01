@@ -237,13 +237,14 @@ I regularly practice Data Structures and Algorithms using Java.
  
  --- 
  
-## 🎓 Certifications 
+## 🎓 Certifications
 
-| 📘 Course | 🏢 Organization | 📅 Year | 🏅 Achievement |
-|:---------:|:--------------:|:------:|:--------------:|
-| Programming in Java | NPTEL (IIT) | 2025 | <img src="https://img.shields.io/badge/🥇_Elite+Silver-FFD700?style=for-the-badge"/> |
-| Design & Analysis of Algorithms | NPTEL (IIT) | 2025 | <img src="https://img.shields.io/badge/📜_Certified-4CAF50?style=for-the-badge"/> |
-| React Development | Ardent Computech Pvt. Ltd. | 2024 | <img src="https://img.shields.io/badge/📜_Certified-2196F3?style=for-the-badge"/> |
+| 📘 Course | 🏢 Organization | 📅 Year | 🏅 Achievement | 📄 Certificate |
+|:---:|:---:|:---:|:---:|:---:|
+| Programming in Java | NPTEL (IIT) | 2025 | 🥇 Elite + Silver (88%) | [View Certificate](./Certifications/NPTEL_Programming_in_Java.pdf) |
+| Design & Analysis of Algorithms | NPTEL (IIT) | 2025 | 📜 Certified | [View Certificate](./Certifications/NPTEL_DAA.pdf) |
+| Programming Using Java | Infosys Springboard | 2026 | 📜 Certified + Internship | [View Certificate](./Certifications/Infosys_Java_Foundation.pdf) |
+| React Development | Ardent Computech Pvt. Ltd. | 2024 | 📜 Certified | [View Certificate](./Certifications/React_Training_Ardent.pdf) |
 
  --- 
 
