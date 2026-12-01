@@ -60,7 +60,7 @@
 ### 💻 Programming Languages
 
 <p>
-  <img src="https://skillicons.dev/icons?i=java,python,c,php,js" />
+  <img src="https://skillicons.dev/icons?i=java,js,c,python,php" />
 </p>
 
 ### 🌐 Frontend Development
@@ -72,7 +72,7 @@
 ### ⚙️ Backend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express" />
+  <img src="https://skillicons.dev/icons?i=nodejs,express,java" />
 </p>
 
 ### 🗄️ Database
