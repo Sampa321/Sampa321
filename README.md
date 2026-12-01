@@ -108,37 +108,106 @@
 A desktop-based banking application designed to manage customers, accounts and financial transactions.
 
 ### Features
+# 🚀 Featured Projects
 
-- 👤 Customer management
-- 🏦 Account creation and management
-- 💰 Deposit and withdrawal
-- 🔄 Fund transfer
-- 🔍 Account and transaction search
-- 🧾 Transaction details and receipt
-- 🗄️ MySQL database integration
-- 🏗️ DAO-based database architecture
+## 🛒 1. E-Commerce App
+**Full Stack Web Application | Personal Project**
 
-🔗 **Repository:**  
-https://github.com/Sampa321/BankManagementSystem
+A full-stack e-commerce platform that enables users to browse products, manage shopping carts, place orders, and make secure payments using Stripe or Cash on Delivery (COD).
+
+**✨ Key Features**
+- 🔐 User authentication and authorization
+- 🛍️ Product browsing and shopping cart management
+- 📦 Order placement and order management
+- 💳 Stripe and Cash on Delivery payments
+- 👨‍💼 Admin dashboard for managing products and orders
+- 📱 Responsive user interface
+
+**🛠️ Technologies:** React.js • Node.js • Express.js • MongoDB • Stripe • Tailwind CSS
+
+🔗 [GitHub Repository](https://github.com/Sampa321/E-Commerce-App) | [Live Demo](https://e-commerce-app-1iox.vercel.app/)
 
 ---
 
-## 📝 Notes App
+## 📄 2. Resume Builder App
+**Full Stack Web Application | Personal Project**
 
-**HTML • CSS • JavaScript**
+A full-stack resume builder that allows users to create, customize, and preview professional resumes using multiple templates. Integrated Gemini AI to assist with generating and improving resume content.
 
-A simple and responsive note-management application.
+**✨ Key Features**
+- 📝 Multiple customizable resume templates
+- 👀 Real-time resume preview
+- 🤖 Gemini AI-powered resume assistance
+- 🔐 User authentication
+- ✏️ Create, edit, and manage resumes
+- 📱 Responsive design
 
-### Features
+**🛠️ Technologies:** React.js • Node.js • Express.js • MongoDB • Gemini AI • Tailwind CSS
 
-- ➕ Add notes
-- ✏️ Update notes
+🔗 [GitHub Repository](https://github.com/Sampa321/Resume-Builder-App) | [Live Demo](https://resume-builder-app-ib88.vercel.app/)
+
+---
+
+## 👥 3. Social Media App
+**Full Stack Web Application | Personal Project**
+
+A full-stack social media application featuring secure authentication, personalized feeds, user profiles, and a connection management system.
+
+**✨ Key Features**
+- 🔐 User registration and login
+- 👤 User profiles and friend suggestions
+- 🤝 Send, accept, and reject connection requests
+- 📰 Personalized social media feed
+- 📸 Create, upload, view, and delete posts
+- ❤️ Like posts
+- 👥 Friend and connection management
+
+**🛠️ Technologies:** React.js • Node.js • Express.js • MongoDB • Tailwind CSS • Postman
+
+🔗 [GitHub Repository](https://github.com/Sampa321/Social-Media-App) | [Live Demo](https://social-media-app-pwgj.vercel.app/)
+
+---
+
+## 🏦 4. Bank Management System
+**Java Desktop Application | Personal Project**
+
+A Java-based desktop banking application developed to practice object-oriented programming, JDBC connectivity, and database management. It supports customer, account, and transaction management.
+
+**✨ Key Features**
+- 👤 Customer management
+- 🏦 Account creation and management
+- 💰 Deposit and withdrawal operations
+- 🔄 Fund transfers
+- 🔍 Account and transaction search
+- 🧾 Transaction details and receipts
+- 🗄️ MySQL database integration
+- 🏗️ DAO-based database architecture
+
+**🛠️ Technologies:** Java • JDBC • MySQL • DBMS
+
+🔗 [GitHub Repository](https://github.com/Sampa321/BankManagementSystem)
+
+---
+
+## 📝 5. Notes App
+**Frontend Web Application | Personal Project**
+
+A simple and responsive note-management application that helps users create, organize, update, and manage their daily notes.
+
+**✨ Key Features**
+- ➕ Add new notes
+- ✏️ Edit and update notes
 - 🗑️ Delete notes
-- ⭐ Star important notes
-- 📱 Responsive interface
+- ⭐ Mark important notes
+- 📱 Responsive user interface
 
-🔗 **Repository:**  
-https://github.com/Sampa321/DailyDevelopmentPracticeTask/tree/main/MiniProject/Note-APP
+**🛠️ Technologies:** HTML5 • CSS3 • JavaScript
+
+🔗 [GitHub Repository](https://github.com/Sampa321/DailyDevelopmentPracticeTask/tree/main/MiniProject/Note-APP)
+
+---
+
+⭐ **More projects and code:** [Explore my GitHub](https://github.com/Sampa321)
 
 ---
  
