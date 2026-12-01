@@ -241,7 +241,7 @@ I regularly practice Data Structures and Algorithms using Java.
 
 | 📘 Course | 🏢 Organization | 📅 Year | 🏅 Achievement | 📄 Certificate |
 |:---:|:---:|:---:|:---:|:---:|
-| Programming in Java | NPTEL (IIT) | 2025 | 🥇 Elite + Silver (88%) | [View Certificate](./Certifications/NPTEL_Programming_in_Java.pdf) |
+| Programming in Java | NPTEL (IIT) | 2025 | 🥇 Elite + Silver (88%) | [View Certificate(https://github.com/Sampa321/Resume/blob/main/Certifications/Programming%20in%20java%20NPTEL%20certification.pdf) |
 | Design & Analysis of Algorithms | NPTEL (IIT) | 2025 | 📜 Certified | [View Certificate](./Certifications/NPTEL_DAA.pdf) |
 | Programming Using Java | Infosys Springboard | 2026 | 📜 Certified + Internship | [View Certificate](./Certifications/Infosys_Java_Foundation.pdf) |
 | React Development | Ardent Computech Pvt. Ltd. | 2024 | 📜 Certified | [View Certificate](./Certifications/React_Training_Ardent.pdf) |
