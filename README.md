@@ -248,19 +248,18 @@ I regularly practice Data Structures and Algorithms using Java.
 
  --- 
 
-# 📊 GitHub Statistics & Activity
+ ## 📊 GitHub Statistics & Analysis
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api?username=Sampa321&show_icons=true&theme=tokyonight&hide_border=true&count_private=true"
+    src="https://github-readme-stats.vercel.app/api?username=Sampa321&show_icons=true&theme=tokyonight&hide_border=true"
     alt="Sampa Nayak's GitHub Statistics"
+    height="180"
   />
-</p>
-
-<p align="center">
   <img
     src="https://streak-stats.demolab.com?user=Sampa321&theme=tokyonight&hide_border=true"
     alt="Sampa Nayak's GitHub Streak"
+    height="180"
   />
 </p>
 
@@ -270,24 +269,7 @@ I regularly practice Data Structures and Algorithms using Java.
     alt="Sampa Nayak's Top Languages"
   />
 </p>
-
-
-
-## 📈 Contribution Activity
-
-<p align="center">
-  <img
-    src="https://github-readme-stats.vercel.app/api?username=Sampa321&show_icons=true&theme=tokyonight&hide_border=true"
-    alt="GitHub Stats"
-    width="48%"
-  />
-  <img
-    src="https://streak-stats.demolab.com?user=Sampa321&theme=tokyonight&hide_border=true"
-    alt="GitHub Streak"
-    width="48%"
-  />
-</p>
-
+ 
 ---
 
 # 🎯 Current Goals
@@ -304,19 +286,14 @@ I regularly practice Data Structures and Algorithms using Java.
 ---
  
  
-## 📊 GitHub Analysis
-<p align="center">  
-    <img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Sampa321&show_icons=true&bg_color=0f2027&theme=tokyonight&hide_border=true" /> 
-    <img src="https://streak-stats.demolab.com?user=Sampa321&theme=tokyonight" />  
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Sampa321&layout=compact&theme=tokyonight" />
-</p>
+## 🏆 GitHub Trophies
 
- --- 
- 
- ## 🏆 GitHub Trophies
- <p align="center"> 
-  <img src="https://github-profile-trophy.vercel.app/?username=Sampa321&theme=radical&no-frame=true&margin-w=10&margin-h=10&column=7&title=Stars,Followers,Commits,Repositories,PullRequest,Issues,MultiLanguage,Experience" />
- </p> 
+<p align="center">
+  <img
+    src="https://github-profile-trophy.vercel.app/?username=Sampa321&theme=tokyonight&no-frame=true&margin-w=10&column=4"
+    alt="Sampa Nayak's GitHub Trophies"
+  />
+</p>
  
  ---
  
