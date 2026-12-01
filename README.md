@@ -66,7 +66,7 @@
 ### 🌐 Frontend Development
 
 <p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,react" />
+  <img src="https://skillicons.dev/icons?i=html,css,js,tailwind-css,react" />
 </p>
 
 ### ⚙️ Backend Development
@@ -84,7 +84,7 @@
 ### 🔧 Tools & Technologies
 
 <p>
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,pycharm" />
+  <img src="https://skillicons.dev/icons?i=postman,git,github,vscode,idea,pycharm" />
 </p>
 
 ### 🧠 Core Computer Science
